@@ -2,9 +2,9 @@
 
 **Data Analyst & Business Intelligence | Systems Programming & Automation** · Cairo, Egypt
 
-I'm a Business Analyst at the U.S. Embassy in Cairo. I use SQL, Power BI, and Excel to turn performance, financial, and program data into dashboards and reports. I automate recurring reporting tasks with Python and VBA.
+I'm a Business Analyst at the U.S. Embassy in Cairo. I turn performance and financial data into dashboards, and I write the Python and VBA that keeps those reports running without manual work. I code in Python, C++ and Rust, and I'm comfortable in Linux, so I build the whole pipeline: from raw data to automated report.
 
-I previously worked on operating system development and write code in C++ and Python. My technical operations experience includes debugging applications, investigating incidents, and working with technical teams to resolve escalations.
+I previously worked on operating system development. My technical operations experience includes debugging applications, investigating incidents, and working with technical teams to resolve escalations.
 
 ## 🌐 Contact Me
 
@@ -34,9 +34,9 @@ I previously worked on operating system development and write code in C++ and Py
 
 ## 📂 Projects
 
-- **[Business Acquisition Analysis](https://github.com/Spooky911/business-acquisition-analysis)** — Used Python to process and validate **13.3 million transactions**, then built a Power BI report to assess customer activity, merchant concentration, and risk.
-- **[Call Center Management & Workforce Forecasting](https://github.com/Spooky911/call-center-management-and-workforce-forecasting)** — Built Power BI and Excel tools that turn half-hourly call forecasts into staffing requirements and schedules for **250 employees**.
-- **[Excel VBA Invoice Automation](https://github.com/Spooky911/excel-vba-invoice-automation)** — Automated invoice numbering, discount and VAT calculations, PDF export, and Outlook draft preparation.
+- **[Business Acquisition Analysis](https://github.com/Spooky911/business-acquisition-analysis)** — Built a Python pipeline to validate **13.3 million transactions** for a Power BI report on merchant concentration and risk. Online transactions made up **11.7% of all records** and **65.8% of records labeled as fraud**.
+- **[Workforce Forecasting](https://github.com/Spooky911/call-center-management-and-workforce-forecasting)** — Turned half-hourly call forecasts into **26 weekly rosters for 250 employees** and flagged the intervals where planned coverage fell short.
+- **[Excel VBA Invoice Automation](https://github.com/Spooky911/excel-vba-invoice-automation)** — From an entered order, two actions generate a numbered invoice, apply discounts and VAT, and open an Outlook draft with the invoice PDF attached.
 
 ## 💼 Experience Highlights
 
