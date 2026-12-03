@@ -1,15 +1,16 @@
 # Hi, I'm Ahmed Maged 👋
 
-**Data Analyst & Business Intelligence** · Cairo, Egypt
+**Data Analyst & Business Intelligence | Systems Programming & Automation** · Cairo, Egypt
 
 I'm a Business Analyst at the U.S. Embassy in Cairo. I use SQL, Power BI, and Excel to turn performance, financial, and program data into dashboards and reports. I automate recurring reporting tasks with Python and VBA.
 
-My technical support and operations experience at Teleperformance and Amazon includes troubleshooting applications, investigating incidents, and coordinating escalations with technical teams. I work with Linux and have a foundation in networking.
+I previously worked on operating system development and write code in C++, Rust, and Python. My technical operations experience includes debugging applications, investigating incidents, and working with technical teams to resolve escalations.
 
-## 🌐 Connect With Me
+## 🌐 Contact Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-maged001/"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://wa.me/201033816403"><img src="https://api.iconify.design/logos/whatsapp-icon.svg" width="40" height="40" alt="WhatsApp" /></a>&nbsp;
   <a href="mailto:Ahmed.Maged.hussein@outlook.com"><img src="https://api.iconify.design/mdi/email.svg?color=%2358a6ff" width="40" height="40" alt="Email" /></a>&nbsp;
   <a href="https://github.com/Spooky911?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub repositories" /></a>
 </p>
@@ -22,21 +23,16 @@ My technical support and operations experience at Teleperformance and Amazon inc
   <img src="https://api.iconify.design/logos/microsoft-power-bi.svg" width="36" height="38" alt="Power BI" />&nbsp;
   <img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" width="40" height="40" alt="Excel" />&nbsp;
   <img src="https://api.iconify.design/logos/tableau-icon.svg" width="38" height="38" alt="Tableau" />&nbsp;
+  <img src="https://api.iconify.design/logos/google-data-studio.svg" width="38" height="38" alt="Google Data Studio" />&nbsp;
   <img src="https://api.iconify.design/logos/jira.svg" width="36" height="36" alt="Jira" />
 </p>
 
-- **Systems & support** · Linux, networking, application and desktop troubleshooting, user access and permissions.
+- **Linux & systems operations** · Linux, networking, user access and permissions, and system and application troubleshooting.
 - **Incident & service operations** · Incident analysis and triage, basic bug fixes, Jira and B2B ticketing, SLA tracking, escalations, and technical documentation.
 - **Programming & automation** · Python, Rust, SQL, C++, Excel VBA, and APIs.
-- **Data & BI** · Power BI, Power Query, Excel, Tableau, Looker Studio, data modeling, and KPI reporting.
+- **Data & BI** · Power BI, Power Query, Excel, Tableau, Google Data Studio, data modeling, and KPI reporting.
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Spooky911&amp;theme=github_dark" width="320" alt="GitHub statistics for Spooky911" />
-</p>
-
-## 📂 Featured Projects
+## 📂 Projects
 
 - **[Business Acquisition Analysis](https://github.com/Spooky911/business-acquisition-analysis)** — Used Python to process and validate **13.3 million transactions**, then built a Power BI report to assess customer activity, merchant concentration, and risk.
 - **[Call Center Management & Workforce Forecasting](https://github.com/Spooky911/call-center-management-and-workforce-forecasting)** — Built Power BI and Excel tools that turn half-hourly call forecasts into staffing requirements and schedules for **250 employees**.
