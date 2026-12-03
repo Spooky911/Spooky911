@@ -4,7 +4,7 @@
 
 I'm a Business Analyst at the U.S. Embassy in Cairo. I use SQL, Power BI, and Excel to turn performance, financial, and program data into dashboards and reports. I automate recurring reporting tasks with Python and VBA.
 
-I previously worked on operating system development and write code in C++, Rust, and Python. My technical operations experience includes debugging applications, investigating incidents, and working with technical teams to resolve escalations.
+I previously worked on operating system development and write code in C++ and Python. My technical operations experience includes debugging applications, investigating incidents, and working with technical teams to resolve escalations.
 
 ## 🌐 Contact Me
 
