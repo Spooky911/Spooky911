@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Maged 👋
+Ahmed Maged 
 
 **Data Analyst & Business Intelligence | Transitioning into DevOps**  
 Cairo, Egypt
