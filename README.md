@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Maged 👋
+# Hi, I'm Ahmed Maged 
 
 **Data Analyst & Business Intelligence | Systems Programming & Automation** · Cairo, Egypt
 
